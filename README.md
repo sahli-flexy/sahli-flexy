@@ -1,16 +1,19 @@
-## Hi there 👋
+# سهلي فليكسي | Sahli Flexy
 
-<!--
-**sahli-flexy/sahli-flexy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+لوحة تحكم عربية احترافية لتجارة شحن الهاتف والبطاقات الرقمية في الجزائر.
 
-Here are some ideas to get you started:
+الموقع المنشور: https://sahli-flexy.github.io
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## الميزات
+
+- لوحة رئيسية وإحصائيات أرباح ومبيعات
+- شحن Mobilis وDjezzy وOoredoo تجريبياً
+- نموذج شحن Idoom التجريبي
+- البطاقات الرقمية وسجل المعاملات
+- إدارة حسابات التجار ولوحة المسؤول
+- تصميم متجاوب للكمبيوتر وشاشات Android
+- بنية جاهزة للربط بواجهات مزودي الخدمة الرسمية لاحقاً
+
+لا تنفذ هذه النسخة أي معاملات مالية حقيقية ولا تخصم رصيداً أو ترسل بيانات إلى مزودي الخدمة.
+
+ملف `api-config.js` يحتوي إعداد تكامل جاهز ومعطّل افتراضياً. عند اعتماد مزودي الخدمة الرسميين، يجب وضع البيانات السرية في خادم منفصل وعدم تضمين مفاتيح API في ملفات GitHub Pages.

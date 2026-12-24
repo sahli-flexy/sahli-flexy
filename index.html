@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b6b55" />
+    <title>سهلي فليكسي | لوحة الإدارة</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%2308785f%22/><text x=%2232%22 y=%2244%22 text-anchor=%22middle%22 font-size=%2238%22 fill=%22white%22>س</text></svg>" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">س</div>
+        <div>
+          <strong>سهلي فليكسي</strong>
+          <span>SAHLI FLEXI</span>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="القائمة الرئيسية">
+        <button class="nav-item active" data-page="home">
+          <span class="nav-icon" data-icon="home"></span><span>الرئيسية</span>
+        </button>
+        <button class="nav-item" data-page="mobile">
+          <span class="nav-icon" data-icon="phone"></span><span>شحن الهاتف</span>
+        </button>
+        <button class="nav-item" data-page="idoom">
+          <span class="nav-icon" data-icon="wifi"></span><span>شحن آيدوم</span>
+        </button>
+        <button class="nav-item" data-page="cards">
+          <span class="nav-icon" data-icon="card"></span><span>البطاقات الرقمية</span>
+        </button>
+        <button class="nav-item" data-page="history">
+          <span class="nav-icon" data-icon="history"></span><span>سجل العمليات</span>
+        </button>
+        <button class="nav-item" data-page="merchants">
+          <span class="nav-icon" data-icon="users"></span><span>حسابات التجار</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button class="nav-item" data-page="admin">
+          <span class="nav-icon" data-icon="settings"></span><span>لوحة المسؤول</span>
+        </button>
+        <button class="nav-item" id="logoutBtn">
+          <span class="nav-icon" data-icon="logout"></span><span>تسجيل الخروج</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">
+          <span data-icon="menu"></span>
+        </button>
+        <div>
+          <p class="eyebrow">مرحباً بعودتك</p>
+          <h1 id="pageTitle">لوحة التحكم</h1>
+        </div>
+        <div class="top-actions">
+          <button class="icon-btn" aria-label="الإشعارات">
+            <span data-icon="bell"></span><i class="notification-dot"></i>
+          </button>
+          <div class="profile">
+            <div class="avatar">ي</div>
+            <div class="profile-copy">
+              <strong>يوسف تاجر</strong>
+              <span>حساب تاجر</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="page active" id="home">
+          <div class="balance-row">
+            <article class="balance-card">
+              <div>
+                <span>الرصيد الحالي</span>
+                <strong>48,250 <small>دج</small></strong>
+              </div>
+              <button class="glass-btn" data-page-link="mobile">شحن رصيد</button>
+            </article>
+            <article class="metric-card">
+              <div class="metric-icon green" data-icon="trend"></div>
+              <div><span>الأرباح اليومية</span><strong>3,840 دج</strong></div>
+              <em>+12.5%</em>
+            </article>
+            <article class="metric-card">
+              <div class="metric-icon blue" data-icon="receipt"></div>
+              <div><span>عمليات اليوم</span><strong>28 عملية</strong></div>
+              <em class="blue-text">اليوم</em>
+            </article>
+          </div>
+
+          <div class="dashboard-grid">
+            <article class="panel chart-panel">
+              <div class="panel-head">
+                <div><span class="panel-kicker">نظرة عامة</span><h2>المبيعات والأرباح</h2></div>
+                <select id="chartPeriod" aria-label="فترة الإحصائيات">
+                  <option>آخر 7 أيام</option><option>آخر 30 يوماً</option>
+                </select>
+              </div>
+              <div class="chart-legend">
+                <span><i class="legend-dot green-dot"></i>المبيعات</span>
+                <span><i class="legend-dot gold-dot"></i>الأرباح</span>
+              </div>
+              <div class="chart" aria-label="رسم بياني للمبيعات والأرباح">
+                <div class="chart-y"><span>40K</span><span>30K</span><span>20K</span><span>10K</span><span>0</span></div>
+                <div class="bars">
+                  <div class="day"><div class="bar-pair"><i style="height:58%"></i><b style="height:34%"></b></div><span>السبت</span></div>
+                  <div class="day"><div class="bar-pair"><i style="height:72%"></i><b style="height:46%"></b></div><span>الأحد</span></div>
+                  <div class="day"><div class="bar-pair"><i style="height:64%"></i><b style="height:39%"></b></div><span>الإثنين</span></div>
+                  <div class="day"><div class="bar-pair"><i style="height:88%"></i><b style="height:55%"></b></div><span>الثلاثاء</span></div>
+                  <div class="day"><div class="bar-pair"><i style="height:76%"></i><b style="height:48%"></b></div><span>الأربعاء</span></div>
+                  <div class="day"><div class="bar-pair"><i style="height:94%"></i><b style="height:62%"></b></div><span>الخميس</span></div>
+                  <div class="day"><div class="bar-pair"><i style="height:82%"></i><b style="height:51%"></b></div><span>الجمعة</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="panel quick-panel">
+              <div class="panel-head"><div><span class="panel-kicker">إجراءات سريعة</span><h2>ابدأ عملية جديدة</h2></div></div>
+              <button class="quick-action" data-page-link="mobile">
+                <span class="quick-icon phone-green" data-icon="phone"></span>
+                <span><strong>شحن الهاتف</strong><small>Mobilis • Djezzy • Ooredoo</small></span>
+                <i data-icon="chevron-left"></i>
+              </button>
+              <button class="quick-action" data-page-link="idoom">
+                <span class="quick-icon wifi-orange" data-icon="wifi"></span>
+                <span><strong>شحن آيدوم</strong><small>ADSL وFibre والأنترنت</small></span>
+                <i data-icon="chevron-left"></i>
+              </button>
+              <button class="quick-action" data-page-link="cards">
+                <span class="quick-icon card-blue" data-icon="card"></span>
+                <span><strong>بطاقات رقمية</strong><small>اشتراكات ومنتجات رقمية</small></span>
+                <i data-icon="chevron-left"></i>
+              </button>
+            </article>
+          </div>
+
+          <article class="panel recent-panel">
+            <div class="panel-head">
+              <div><span class="panel-kicker">آخر الأنشطة</span><h2>المعاملات الأخيرة</h2></div>
+              <button class="text-btn" data-page-link="history">عرض الكل <i data-icon="chevron-left"></i></button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>العملية</th><th>الرقم</th><th>المبلغ</th><th>الربح</th><th>الحالة</th><th>الوقت</th></tr></thead>
+                <tbody id="recentRows"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+
+        <section class="page" id="mobile">
+          <div class="service-layout">
+            <article class="panel service-form">
+              <div class="panel-head"><div><span class="panel-kicker">المعاملات الجديدة</span><h2>شحن رصيد الهاتف</h2></div></div>
+              <form id="mobileForm" class="form">
+                <label>اختر الشبكة
+                  <div class="operator-grid">
+                    <label class="operator selected"><input type="radio" name="operator" value="Mobilis" checked /><span class="operator-logo mobilis">M</span><strong>موبيليس</strong></label>
+                    <label class="operator"><input type="radio" name="operator" value="Djezzy" /><span class="operator-logo djezzy">D</span><strong>جازي</strong></label>
+                    <label class="operator"><input type="radio" name="operator" value="Ooredoo" /><span class="operator-logo ooredoo">O</span><strong>اوريدو</strong></label>
+                  </div>
+                </label>
+                <label>رقم الهاتف<div class="input-wrap"><span data-icon="phone"></span><input name="phone" inputmode="numeric" placeholder="0550 00 00 00" required /></div></label>
+                <label>قيمة الشحن
+                  <div class="amount-grid">
+                    <label><input type="radio" name="amount" value="100" /><span>100 دج</span></label>
+                    <label><input type="radio" name="amount" value="200" /><span>200 دج</span></label>
+                    <label><input type="radio" name="amount" value="500" checked /><span>500 دج</span></label>
+                    <label><input type="radio" name="amount" value="1000" /><span>1000 دج</span></label>
+                  </div>
+                </label>
+                <button type="submit" class="primary-btn">تأكيد الشحن التجريبي</button>
+              </form>
+            </article>
+            <aside class="panel demo-info">
+              <span class="demo-badge">وضع تجريبي</span>
+              <div class="demo-icon" data-icon="shield"></div>
+              <h3>لا يتم تنفيذ أي معاملة حقيقية</h3>
+              <p>هذه الواجهة جاهزة للربط مع مزودي الدفع الرسميين. لن يتم خصم أي رصيد أو إرسال بيانات إلى الشبكات.</p>
+              <div class="api-ready"><i></i><span>جاهزة لتكامل API</span></div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="page" id="idoom">
+          <div class="service-layout">
+            <article class="panel service-form">
+              <div class="panel-head"><div><span class="panel-kicker">اتصالات الجزائر</span><h2>شحن آيدوم</h2></div></div>
+              <form id="idoomForm" class="form">
+                <label>نوع الاشتراك
+                  <div class="idoom-types">
+                    <label class="idoom-type selected"><input type="radio" name="type" value="ADSL" checked /><span data-icon="wifi"></span><strong>ADSL</strong></label>
+                    <label class="idoom-type"><input type="radio" name="type" value="Fibre" /><span data-icon="bolt"></span><strong>Fibre</strong></label>
+                  </div>
+                </label>
+                <label>رقم الاشتراك أو رقم الهاتف<div class="input-wrap"><span data-icon="hash"></span><input name="subscription" placeholder="0XXXXXXXXX" required /></div></label>
+                <label>قيمة التعبئة
+                  <select name="idoomAmount" class="field-select"><option>1000 دج</option><option>2000 دج</option><option>3000 دج</option><option>5000 دج</option></select>
+                </label>
+                <button type="submit" class="primary-btn">تأكيد الشحن التجريبي</button>
+              </form>
+            </article>
+            <aside class="panel demo-info"><span class="demo-badge">وضع تجريبي</span><div class="demo-icon" data-icon="wifi"></div><h3>عرض اشتراكات آيدوم</h3><p>يمكن توسيع النموذج لربط العروض والأسعار مباشرة عبر واجهة مزود الخدمة الرسمي.</p><div class="api-ready"><i></i><span>جاهزة لتكامل API</span></div></aside>
+          </div>
+        </section>
+
+        <section class="page" id="cards">
+          <div class="panel-head page-heading"><div><span class="panel-kicker">العالم الرقمي</span><h2>البطاقات الرقمية</h2></div></div>
+          <div class="cards-grid">
+            <article class="digital-card"><div class="card-art gift"><span data-icon="gift"></span></div><div class="card-body"><span>بطاقات هدايا</span><h3>Google Play</h3><p>من 500 إلى 5000 دج</p><button data-card="Google Play">اختيار البطاقة</button></div></article>
+            <article class="digital-card"><div class="card-art steam"><span data-icon="game"></span></div><div class="card-body"><span>بطاقات ألعاب</span><h3>Steam</h3><p>من 1000 إلى 10000 دج</p><button data-card="Steam">اختيار البطاقة</button></div></article>
+            <article class="digital-card"><div class="card-art net"><span data-icon="play"></span></div><div class="card-body"><span>اشتراكات</span><h3>Netflix & apps</h3><p>اشتراكات شهرية</p><button data-card="Netflix">اختيار البطاقة</button></div></article>
+          </div>
+        </section>
+
+        <section class="page" id="history">
+          <article class="panel">
+            <div class="panel-head"><div><span class="panel-kicker">العمليات السابقة</span><h2>سجل المعاملات</h2></div><button class="outline-btn" id="exportBtn" data-icon="download">تصدير</button></div>
+            <div class="filters"><input id="searchHistory" placeholder="ابحث برقم العملية أو الرقم..." /><select id="statusFilter"><option value="all">كل الحالات</option><option value="ناجحة">ناجحة</option><option value="قيد الانتظار">قيد الانتظار</option></select></div>
+            <div class="table-wrap"><table><thead><tr><th>رقم العملية</th><th>النوع</th><th>الرقم</th><th>المبلغ</th><th>الربح</th><th>الحالة</th><th>التاريخ</th></tr></thead><tbody id="historyRows"></tbody></table></div>
+          </article>
+        </section>
+
+        <section class="page" id="merchants">
+          <div class="merchant-summary">
+            <article class="summary-card"><span>إجمالي التجار</span><strong>24</strong><em>+3 هذا الشهر</em></article>
+            <article class="summary-card"><span>التجار النشطون</span><strong>21</strong><em>87.5%</em></article>
+            <article class="summary-card"><span>رصيد التجار</span><strong>184,500 دج</strong><em>متاح</em></article>
+          </div>
+          <article class="panel">
+            <div class="panel-head"><div><span class="panel-kicker">إدارة الشبكة</span><h2>حسابات التجار</h2></div><button class="primary-btn small" id="addMerchant">إضافة تاجر</button></div>
+            <div class="table-wrap"><table><thead><tr><th>التاجر</th><th>رقم الهاتف</th><th>الرصيد</th><th>الأرباح</th><th>الحالة</th><th>الإجراء</th></tr></thead><tbody id="merchantRows"></tbody></table></div>
+          </article>
+        </section>
+
+        <section class="page" id="admin">
+          <div class="merchant-summary">
+            <article class="summary-card"><span>مبيعات المنصة</span><strong>842,300 دج</strong><em>هذا الشهر</em></article>
+            <article class="summary-card"><span>أرباح المنصة</span><strong>84,230 دج</strong><em>+18.2%</em></article>
+            <article class="summary-card"><span>المعاملات</span><strong>1,248</strong><em>آخر 30 يوماً</em></article>
+          </div>
+          <div class="dashboard-grid">
+            <article class="panel"><div class="panel-head"><div><span class="panel-kicker">النظام</span><h2>حالة الخدمات</h2></div></div><div class="service-status"><div><span class="status-dot"></span><strong>Mobilis API</strong><em>متصل تجريبياً</em></div><div><span class="status-dot"></span><strong>Djezzy API</strong><em>متصل تجريبياً</em></div><div><span class="status-dot"></span><strong>Ooredoo API</strong><em>متصل تجريبياً</em></div></div></article>
+            <article class="panel"><div class="panel-head"><div><span class="panel-kicker">الإعدادات</span><h2>تكاملات المستقبل</h2></div></div><div class="integration"><span data-icon="plug"></span><div><strong>مزود الدفع الرسمي</strong><p>جاهز للإضافة عبر ملف إعدادات منفصل</p></div><button class="outline-btn">تكوين</button></div></article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div class="overlay" id="overlay"></div>
+    <div class="toast" id="toast"><span data-icon="check"></span><div><strong id="toastTitle">تم بنجاح</strong><small id="toastText">تمت العملية التجريبية</small></div></div>
+    <script src="./api-config.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
